@@ -1,0 +1,1 @@
+profiles标签的属性，需要有build-resources-filter为true时，配置文件中@@占位符才能引用profiles标签的属性
